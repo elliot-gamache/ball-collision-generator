@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+
+# Python
+.venv/
+__pycache__/
+
+# Blender backups
+*.blend1
+
+# macOS
+.DS_Store
+
+# Build output
+*.zip
