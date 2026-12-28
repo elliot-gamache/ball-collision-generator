@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "ball_collision"
+version = "0.1.0"
+name = "Collidy"
+tagline = "Animate two spheres colliding and bouncing"
+maintainer = "Elliot Gamache"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
